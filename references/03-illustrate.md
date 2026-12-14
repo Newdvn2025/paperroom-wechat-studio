@@ -1,3 +1,5 @@
+> **交互要求**：本阶段所有需要用户回答的节点，一律按 [00-interaction-protocol.md](00-interaction-protocol.md) 的标准提问卡用**弹窗**提问（带推荐项与「其他」），不要在聊天里让用户自己猜怎么回答。
+
 # 阶段三 · 调取个人 IP 规划分镜与自动配图
 
 当 `article.md` 文稿经用户确认定稿后进入本阶段。核心目标是用当前公众号已定稿的个人 IP 角色（`clean-reference` + `illustrationScheme`）生成 **认知清晰、风格高度统一** 的 16:9 正文插图，并自动插入 `article.md` 对应章节。
