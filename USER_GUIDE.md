@@ -20,7 +20,34 @@
 - **OpenAI Codex（桌面版 / CLI）**
 - **Claude Code / Cursor / Windsurf / Cline / OpenClaw**
 
-### 2. 三步完成安装（只需装一次）
+### 2. 最省事：直接对你的 Agent 说一句话，让它帮你安装（推荐）
+
+不想碰终端？打开你正在用的 Agent（反重力 / Claude Code / Codex / Trae / WorkBuddy / Cursor 等任意一款），**把下面这段话整段复制发给它**，它会自己完成下载、安装和验证：
+
+> ```text
+> 请帮我安装「赛博净弘公众号工作台」这个 Skill，项目地址是 https://github.com/Newdvn2025/paperroom-wechat-studio ，按下面步骤做：
+> 1. 先运行 node -v 确认已安装 Node.js 18 或更高版本；如果没有，告诉我去 https://nodejs.org 下载 LTS 版，装完再继续。
+> 2. 把仓库 clone 到当前用户目录下的一个临时文件夹（比如 ~/paperroom-wechat-studio）；如果没有 git，就去 https://github.com/Newdvn2025/paperroom-wechat-studio/releases 下载最新的 paperroom-wechat-studio.zip 并解压。
+> 3. 进入该目录，运行：node scripts/paperroom.mjs install
+>    这个命令会自动检测我电脑上已安装的各类 Agent，并把 Skill 装到对应的全局技能目录。
+> 4. 安装完成后，运行 node scripts/paperroom.mjs env check 验证能正常输出，并告诉我装到了哪些位置。
+> 5. 提醒我是否需要新开一个对话或重启软件让 Skill 生效。
+> 安装过程中如果需要我授权访问文件夹或联网，请直接提示我点同意。
+> ```
+
+**用 Agent 安装时要注意 3 点：**
+
+1. **遇到授权弹窗请点「允许」**：安装需要把文件写到你的用户目录（如 `~/.agents/skills/`）并联网下载，Agent 会弹出权限确认，点同意即可（反重力 / Codex / Trae 等带沙箱的软件都是这样）。
+2. **装完新开一个对话**：Agent 只在新对话启动时才会扫描 Skill 列表，装好后请**新建一个对话**（或重启软件），再说「打开赛博净弘公众号工作台」。
+3. **怎么确认装成功了**：新对话里问一句「你现在有哪些 Skill？有没有赛博净弘公众号工作台？」，能看到它就说明成功了。
+
+> [!TIP]
+> **只想装在某一个项目里、不想动全局目录？** 把第 3 步换成：`node scripts/paperroom.mjs install --target workspace --workspace "<你的项目文件夹路径>"`，Skill 就只对那个文件夹生效。
+
+> [!NOTE]
+> **豆包工作台 / WorkBuddy 桌面端**如果不允许 Agent 执行终端命令，请直接用下面的「方式 C」手动导入 ZIP 包。
+
+### 3. 手动安装（Agent 装不上时的备选，只需装一次）
 
 > **电脑基础前提**：电脑已安装 **Node.js 18 或更高版本**（可在终端输入 `node -v` 检查；若未安装，前往 https://nodejs.org 下载 LTS 长期支持版双击安装即可，全程无需执行 `npm install`）。
 
