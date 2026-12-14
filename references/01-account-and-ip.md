@@ -22,7 +22,9 @@
 
 ---
 
-## 二、 正式新建专属公众号（四小步渐进定稿）
+## 二、 正式新建专属公众号（先选固定模板 + 四小步渐进定稿）
+
+> **前置检查**：开始建号前先看 `env check` 是否已完成「第 0 步：选择固定排版风格模板」（`defaultTheme` 或 `themeConfirmed`）。若还未选模板，必须先运行 `node "<SKILL_DIR>/scripts/paperroom.mjs" theme-gallery --out "./theme-gallery.html"` 弹出 20 套模板预览画廊，请用户输入**编号（`01`~`20`）或名称**并用 `select-theme` 锁定（`account create` 会自动继承已锁定的固定模板！）。
 
 不要一次性甩出十几道填空题。按以下 4 小步流畅引导，每步定稿后调用 `account create` 或 `account update` 持久化。
 
@@ -92,8 +94,9 @@
    node "<SKILL_DIR>/scripts/paperroom.mjs" prompt illustration-board --scheme-style <teaching|sketch|character>
    ```
    以 `clean-reference.jpg` 为参考图生成 `<accountDir>/illustration-board.jpg`，确认后更新账号：`account update --board "<accountDir>/illustration-board.jpg"`。
-3. **选定默认排版主题与首尾卡片**：
-   - 可运行 `catalog themes` 和 `catalog cards` 查看 20 套主题（如教程常用 `guide` 清晰指南 / `saffron-notes` 鸢尾方法簿 / `field-atlas` 碧玉数据册；评论常用 `press` 黑白周刊 / `morning-edition` 晨报副刊；随笔常用 `field` 山野手记 / `red-seal` 丹笺小集）及文末收尾样式（`ipcard` IP 关注卡 / `starhero` 横幅星标卡 / `starposter` AI 大角色星标海报）。
+3. **确认首尾名片（固定排版模板已在开工第 0 步自动继承）**：
+   - 排版主题默认直接使用用户在开工第 0 步通过 `theme-gallery` 选定的固定风格模板（无需重复让用户盲选；若用户此时想换模板，重新打开 `theme-gallery` 让其输入编号 `01`~`20` 或名称并执行 `select-theme` 即可）。
+   - 可运行 `catalog cards` 为账号配置开篇品牌名片与文末收尾样式（`ipcard` IP 关注卡 / `starhero` 横幅星标卡 / `starposter` AI 大角色星标海报）。
    - 若用户选 `starposter`，可调 `prompt star-poster` 生成一张专属文末星标海报并用 `--star-poster` 绑定到账号。
 
 ---

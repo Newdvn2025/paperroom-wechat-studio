@@ -24,15 +24,15 @@
 
 ---
 
-## 二、 渲染工作台 20 套主题本地预览页（`wechat-preview.html`）
+## 二、 套用已锁定的固定风格模板渲染本地预览页（`wechat-preview.html`）
 
-将 `{ "title": "...", "author": "...", "digest": "...", "coverPath": "./images/cover.jpg", "theme": "<可选覆盖主题ID>" }` 写入 `<articleDir>/render-input.json`（或直接用账号默认主题），执行离线排版渲染：
+默认直接套用该账号在项目开工前已锁定的**固定排版风格模板**，将 `{ "title": "...", "author": "...", "digest": "...", "coverPath": "./images/cover.jpg" }` 写入 `<articleDir>/render-input.json`，执行离线排版渲染：
 
 ```bash
 node "<SKILL_DIR>/scripts/paperroom.mjs" render "<articleDir>" --data @"<articleDir>/render-input.json"
 ```
 
-- 如用户想换风格，可运行 `catalog themes` 查看全部 **20 套主题**（`field` 山野手记、`press` 黑白周刊、`guide` 清晰指南、`letter` 复古信笺、`grid` 方格笔记、`story` 人物侧写、`lagoon` 海港插页、`cobalt` 橙蓝公告、`berry` 莓色来信、`forest` 植物观察簿、`night` 夜行技术报、`brick` 铅印专栏、`morning-edition` 晨报副刊、`red-seal` 丹笺小集、`field-atlas` 碧玉数据册、`light-gallery` 留白摄影册、`midnight-screen` 午夜放映厅、`color-bulletin` 柚黄快讯、`saffron-notes` 鸢尾方法簿、`night-editorial` 乌梅人物志）与 **6 种纸张底纹**（`plain` 素纸、`cotton` 棉纸、`speckled` 细砂纸、`dotted` 点阵纸、`grid` 方格纸、`letter` 横纹信笺），随时加 `--theme <id> --paper <id>` 秒级重渲！
+- 仅当用户临时要求更换本篇或整个账号的风格模板时，可运行 `theme-gallery` 弹出 20 套可视化模板页，支持直接传**编号（`01`~`20`）或中文名称**（如 `--theme 19` 或 `--theme 鸢尾方法簿`）及 **6 种纸张底纹**（`plain` 素纸、`cotton` 棉纸、`speckled` 细砂纸、`dotted` 点阵纸、`grid` 方格纸、`letter` 横纹信笺）秒级重渲！
 - 检查 `render` 输出中的 `imageWarnings` 必须为空，且 `publication.readyForPush` 为 `true`。
 
 ---
