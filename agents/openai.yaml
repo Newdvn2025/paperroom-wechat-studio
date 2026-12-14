@@ -1,0 +1,4 @@
+interface:
+  display_name: "赛博净弘公众号工作台"
+  short_description: "创建公众号个人IP与配图方案，选题写稿或文章洗稿改写，20套主题排版并直推公众号草稿箱"
+  default_prompt: "用 $paperroom-wechat-studio，先帮我创建或选择一个公众号 IP 档案，然后根据我的话题或参考文章完成写稿、IP 配图、20 套主题排版预览并推送到公众号草稿箱。"

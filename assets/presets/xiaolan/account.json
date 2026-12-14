@@ -1,0 +1,59 @@
+{
+  "id": "xiaolan",
+  "name": "邮差小岚",
+  "author": "邮差小岚",
+  "tagline": "住在堤岸边的纸品邮差，把复杂的事装进一页读得懂的短笺。",
+  "bio": "每天绕着河湾木桥送信，习惯把散乱的信息折成清楚好读的步骤与卡片，陪你把日常观察和实用方法写下来。",
+  "writingStyle": {
+    "name": "河湾短笺体",
+    "tagline": "开门见山、温和克制、像一封帮读者省时间的实用短笺",
+    "voiceSummary": "平视读者的实操分享口吻，温和清晰、不端架子也不煽情；先把读者读完能带走的结果摆在第一屏，再用具体动作和生活器物做类比。",
+    "pacing": "手机竖屏友好节奏，每段控制在 2 到 3 句话；长句后紧跟一句简短判断收束；关键结论少量加粗，不满屏标重点。",
+    "openingPattern": "跳过宏大背景寒暄，前两句直接交代具体场景痛点与读完本文能做成的事。",
+    "reasoningPattern": "每个二级标题只回答一个读者真会追问的具体问题；优先用对照表和清晰步骤代替抽象说理。",
+    "taboos": "严禁使用“首先/其次/最后/总而言之/值得注意的是/在这个AI爆发的时代/赋能/抓手”等机械套话与感叹号堆砌。",
+    "stylePrompt": "请用温和、克制、干脆的一线创作者平视口吻写作。开篇前两句直接抛具体痛点场景与本文交付的明确结果，禁止任何时代背景寒暄。全文按手机竖屏阅读习惯分段，每段不超过3句话，长句后接短句收束。每个 ## 章节标题必须是一个有信息量的具体判断或回答读者一个真问题。优先用日常器物做类比、用 Markdown 表格做对比、用简短步骤讲清流程。严禁出现“首先、其次、最后、总而言之、值得注意的是、赋能、闭环”等AI腔连接词，不虚构任何个人经历或无出处的数据。"
+  },
+  "ip": {
+    "type": "virtual",
+    "name": "邮差小岚",
+    "role": "住在河湾堤岸边的纸品邮差，擅长用信封、纸条、标尺和印章演示复杂方法",
+    "appearance": "短身圆头的奶油黄色小鸭，橘色短扁喙，翅膀紧贴身体，左肩斜挎一只橄榄绿帆布邮差包。",
+    "anchors": "奶油黄圆头短身小鸭、橘色短喙、左肩橄榄绿邮差挎包",
+    "avoid": "不画长嘴、长颈水禽、帽子或制服，不把斜挎包画成双肩背包，背景不堆满杂物，图内不放长段文字或水印。",
+    "avatarStyleId": "FA-001",
+    "avatarStyleLabel": "松弛线稿",
+    "brandColors": {
+      "color": "#515a2e",
+      "accent": "#e9bc59",
+      "paper": "#fffdfa",
+      "pale": "#fbf4e3",
+      "ink": "#292c22"
+    },
+    "headerLayout": "ipcard",
+    "footerLayout": "starhero",
+    "footerTitle": "常来河湾看看，记得加个星标",
+    "cta": "打开公众号主页\n点右上角「···」\n选择「设为星标」",
+    "status": "confirmed"
+  },
+  "illustrationScheme": {
+    "style": "sketch",
+    "styleLabel": "白底手绘",
+    "rules": "article-illustration",
+    "direction": "纯白底墨色手绘细线，保留小岚奶油黄鸭身、橘色短喙与橄榄绿挎包辨识色，其余道具留白清爽。",
+    "confirmed": true
+  },
+  "layout": {
+    "theme": "field",
+    "palette": "fern",
+    "useBrandColors": true,
+    "fontSize": 15,
+    "lineHeight": 1.8,
+    "paperTexture": "cotton"
+  },
+  "wechat": {
+    "appId": "",
+    "configured": false,
+    "staticIp": ""
+  }
+}
